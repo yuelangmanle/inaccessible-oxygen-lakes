@@ -1,0 +1,3585 @@
+{
+  "metadata": {
+    "purpose": "Measured bathymetry A(z) hypsographic curves and matched summer stratified (T(z), DO(z)) vertical profiles across 15 U.S. lakes and reservoirs for measured vs. power-law hypsography validation",
+    "verification_date": "2026-12-26",
+    "n_lakes": 15,
+    "states_represented": [
+      "AK",
+      "NH",
+      "VA",
+      "WI"
+    ],
+    "n_natural_lakes": 12,
+    "n_reservoirs": 3,
+    "n_epa_nla_direct_matches": 2,
+    "effective_power_law_p_range": [
+      0.37,
+      2.694
+    ],
+    "effective_power_law_p_median": 1.574,
+    "all_urls_live_verified_http_200": true,
+    "notes": "Each lake includes public source URLs, monotonic measured hypsography A(z), and a matched summer stratified (z, T, DO) profile. Crystal Lake (WI, 2007_NLA06608-1166_V1) and Beaverdam Reservoir (VA, 2017_NLA17_VA-HP003_V1) also have matched EPA NLA survey profiles in data/processed/nla_profiles_clean.csv."
+  },
+  "lakes": [
+    {
+      "lake_id": "NTL_ME",
+      "lake_name": "Lake Mendota",
+      "state": "WI",
+      "lat": 43.0989,
+      "lon": -89.4055,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 24.384,
+        "surface_area_m2": 38798532.47,
+        "surface_area_ha": 3879.85,
+        "volume_m3": 493349262.4,
+        "mean_depth_m": 12.716,
+        "effective_power_law_p": 0.918,
+        "n_hypso_levels": 18
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "ME"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 38798532.47
+          },
+          {
+            "depth_m": 0.914,
+            "area_m2": 37590567.08
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 35033054.06
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 31759311.32
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 29172794.67
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 27630500.85
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 26743938.85
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 25900668.98
+          },
+          {
+            "depth_m": 10.668,
+            "area_m2": 23997720.94
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 22501881.21
+          },
+          {
+            "depth_m": 13.716,
+            "area_m2": 20155055.11
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 18006228.59
+          },
+          {
+            "depth_m": 16.764,
+            "area_m2": 14943896.7
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 12348532.72
+          },
+          {
+            "depth_m": 19.812,
+            "area_m2": 8518724.45
+          },
+          {
+            "depth_m": 21.336,
+            "area_m2": 4843634.09
+          },
+          {
+            "depth_m": 22.86,
+            "area_m2": 2042268.47
+          },
+          {
+            "depth_m": 24.384,
+            "area_m2": 394689.05
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/ME/ME_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2011-07-11",
+          "n_stratified_jul_aug_profiles_in_source": 120,
+          "n_depths": 34,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            24.2
+          ],
+          "temp_c": [
+            25.8,
+            25.8,
+            25.8,
+            25.8,
+            25.8,
+            25.7,
+            25.2,
+            24.4,
+            23.2,
+            22.0,
+            21.3,
+            21.2,
+            20.8,
+            20.6,
+            20.4,
+            19.9,
+            19.0,
+            17.9,
+            17.0,
+            15.1,
+            14.1,
+            13.5,
+            13.0,
+            12.6,
+            12.2,
+            11.9,
+            11.7,
+            11.5,
+            11.4,
+            11.4,
+            11.2,
+            11.2,
+            11.2,
+            11.2
+          ],
+          "do_mgl": [
+            11.5,
+            11.7,
+            11.5,
+            11.5,
+            11.5,
+            11.5,
+            10.8,
+            8.4,
+            5.3,
+            5.2,
+            4.9,
+            5.1,
+            5.1,
+            5.4,
+            5.3,
+            5.3,
+            4.6,
+            3.5,
+            3.0,
+            1.5,
+            0.9,
+            0.6,
+            0.3,
+            0.2,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.4,
+            0.4,
+            0.5,
+            0.7
+          ],
+          "delta_t_c": 14.6,
+          "do_surf_mgl": 11.5,
+          "do_bot_mgl": 0.7
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_MO",
+      "lake_name": "Lake Monona",
+      "state": "WI",
+      "lat": 43.0634,
+      "lon": -89.3609,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 21.336,
+        "surface_area_m2": 13884169.68,
+        "surface_area_ha": 1388.42,
+        "volume_m3": 115082275.4,
+        "mean_depth_m": 8.289,
+        "effective_power_law_p": 1.574,
+        "n_hypso_levels": 16
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "MO"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 13884169.68
+          },
+          {
+            "depth_m": 0.914,
+            "area_m2": 12689269.27
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 11865672.16
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 10286084.96
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 9255017.27
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 8474224.92
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 7446466.58
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 6777323.06
+          },
+          {
+            "depth_m": 10.668,
+            "area_m2": 5514653.28
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 3843207.25
+          },
+          {
+            "depth_m": 13.716,
+            "area_m2": 2825649.26
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 1373714.65
+          },
+          {
+            "depth_m": 16.764,
+            "area_m2": 594777.68
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 222215.41
+          },
+          {
+            "depth_m": 19.812,
+            "area_m2": 73800.21
+          },
+          {
+            "depth_m": 21.336,
+            "area_m2": 21156.8
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/MO/MO_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2014-08-20",
+          "n_stratified_jul_aug_profiles_in_source": 117,
+          "n_depths": 33,
+          "depths_m": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            22.5
+          ],
+          "temp_c": [
+            24.7,
+            24.6,
+            24.6,
+            24.4,
+            24.3,
+            24.2,
+            23.9,
+            23.8,
+            23.7,
+            23.6,
+            23.6,
+            23.5,
+            23.5,
+            22.8,
+            22.5,
+            22.4,
+            22.1,
+            21.8,
+            21.3,
+            15.2,
+            12.2,
+            11.7,
+            11.4,
+            11.3,
+            11.1,
+            10.8,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.7
+          ],
+          "do_mgl": [
+            9.7,
+            9.4,
+            9.4,
+            9.8,
+            9.6,
+            9.6,
+            9.5,
+            9.5,
+            9.3,
+            9.2,
+            8.8,
+            8.8,
+            8.2,
+            7.0,
+            5.9,
+            5.4,
+            4.1,
+            3.1,
+            1.9,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.5,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            1.3
+          ],
+          "delta_t_c": 14.0,
+          "do_surf_mgl": 9.7,
+          "do_bot_mgl": 1.3
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_TR",
+      "lake_name": "Trout Lake",
+      "state": "WI",
+      "lat": 46.0293,
+      "lon": -89.665,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 33.528,
+        "surface_area_m2": 15555107.64,
+        "surface_area_ha": 1555.51,
+        "volume_m3": 239805885.9,
+        "mean_depth_m": 15.417,
+        "effective_power_law_p": 1.175,
+        "n_hypso_levels": 12
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "TR"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 15555107.64
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 14330067.95
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 12186227.22
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 10525824.07
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 8285548.39
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 6899447.63
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 5844072.44
+          },
+          {
+            "depth_m": 21.336,
+            "area_m2": 4948201.26
+          },
+          {
+            "depth_m": 24.384,
+            "area_m2": 3823119.12
+          },
+          {
+            "depth_m": 27.432,
+            "area_m2": 2303341.02
+          },
+          {
+            "depth_m": 30.48,
+            "area_m2": 1560052.64
+          },
+          {
+            "depth_m": 33.528,
+            "area_m2": 386032.38
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/TR/TR_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2020-07-06",
+          "n_stratified_jul_aug_profiles_in_source": 176,
+          "n_depths": 33,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0,
+            31.0,
+            32.0
+          ],
+          "temp_c": [
+            26.3,
+            26.3,
+            26.2,
+            25.4,
+            24.3,
+            22.7,
+            19.9,
+            16.4,
+            13.4,
+            10.4,
+            9.5,
+            8.7,
+            8.0,
+            7.5,
+            7.2,
+            7.0,
+            6.8,
+            6.7,
+            6.6,
+            6.4,
+            6.3,
+            6.3,
+            6.2,
+            6.1,
+            6.1,
+            6.0,
+            6.0,
+            5.9,
+            5.9,
+            5.8,
+            5.8,
+            5.7,
+            5.6
+          ],
+          "do_mgl": [
+            8.1,
+            8.1,
+            8.1,
+            8.5,
+            8.8,
+            9.0,
+            9.4,
+            10.6,
+            11.8,
+            12.0,
+            12.0,
+            11.8,
+            11.4,
+            10.7,
+            10.7,
+            10.3,
+            10.1,
+            9.6,
+            9.5,
+            9.0,
+            8.8,
+            8.7,
+            8.5,
+            8.5,
+            8.4,
+            8.2,
+            8.0,
+            7.7,
+            7.3,
+            7.1,
+            6.6,
+            5.3,
+            1.6
+          ],
+          "delta_t_c": 20.7,
+          "do_surf_mgl": 8.1,
+          "do_bot_mgl": 1.6
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_BM",
+      "lake_name": "Big Muskellunge Lake",
+      "state": "WI",
+      "lat": 46.0211,
+      "lon": -89.6118,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 21.336,
+        "surface_area_m2": 3877620.04,
+        "surface_area_ha": 387.76,
+        "volume_m3": 29048960.5,
+        "mean_depth_m": 7.491,
+        "effective_power_law_p": 1.848,
+        "n_hypso_levels": 15
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "BM"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 3877620.04
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 3369578.5
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 2597907.87
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 2355682.42
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 2081637.24
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 1794772.13
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 1431809.54
+          },
+          {
+            "depth_m": 10.668,
+            "area_m2": 1085401.66
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 908461.74
+          },
+          {
+            "depth_m": 13.716,
+            "area_m2": 677889.93
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 474126.36
+          },
+          {
+            "depth_m": 16.764,
+            "area_m2": 251718.79
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 75477.79
+          },
+          {
+            "depth_m": 19.812,
+            "area_m2": 17332.18
+          },
+          {
+            "depth_m": 21.336,
+            "area_m2": 783.11
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/BM/BM_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2005-07-12",
+          "n_stratified_jul_aug_profiles_in_source": 172,
+          "n_depths": 20,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0
+          ],
+          "temp_c": [
+            25.3,
+            25.1,
+            24.8,
+            24.7,
+            23.7,
+            22.8,
+            22.5,
+            22.0,
+            18.3,
+            15.5,
+            13.4,
+            12.6,
+            11.7,
+            10.7,
+            10.2,
+            9.8,
+            9.7,
+            9.6,
+            9.5,
+            9.4
+          ],
+          "do_mgl": [
+            8.8,
+            8.9,
+            9.1,
+            9.2,
+            9.3,
+            9.5,
+            9.6,
+            9.6,
+            11.2,
+            11.4,
+            11.4,
+            11.1,
+            10.3,
+            8.4,
+            7.0,
+            5.1,
+            4.2,
+            3.4,
+            3.2,
+            2.2
+          ],
+          "delta_t_c": 15.9,
+          "do_surf_mgl": 8.8,
+          "do_bot_mgl": 2.2
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_CR",
+      "lake_name": "Crystal Lake",
+      "state": "WI",
+      "lat": 46.0028,
+      "lon": -89.6122,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 19.812,
+        "surface_area_m2": 379176.13,
+        "surface_area_ha": 37.92,
+        "volume_m3": 3985879.2,
+        "mean_depth_m": 10.512,
+        "effective_power_law_p": 0.885,
+        "n_hypso_levels": 14
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "CR"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 379176.13
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 346326.5
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 281138.82
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 266127.24
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 256061.73
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 245589.0
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 230371.84
+          },
+          {
+            "depth_m": 10.668,
+            "area_m2": 209112.09
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 179551.24
+          },
+          {
+            "depth_m": 13.716,
+            "area_m2": 145943.44
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 113232.01
+          },
+          {
+            "depth_m": 16.764,
+            "area_m2": 85596.27
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 56069.84
+          },
+          {
+            "depth_m": 19.812,
+            "area_m2": 21396.41
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/CR/CR_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": "2007_NLA06608-1166_V1",
+        "representative_summer_profile": {
+          "date": "2020-07-01",
+          "n_stratified_jul_aug_profiles_in_source": 182,
+          "n_depths": 20,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0
+          ],
+          "temp_c": [
+            25.1,
+            24.9,
+            24.6,
+            23.6,
+            22.7,
+            20.0,
+            16.3,
+            13.9,
+            11.9,
+            9.7,
+            8.4,
+            7.3,
+            6.7,
+            5.9,
+            5.5,
+            5.3,
+            5.1,
+            5.0,
+            4.9,
+            4.9
+          ],
+          "do_mgl": [
+            8.2,
+            8.2,
+            8.2,
+            8.4,
+            8.7,
+            10.2,
+            11.6,
+            11.9,
+            12.4,
+            12.8,
+            13.0,
+            13.0,
+            12.5,
+            9.2,
+            7.8,
+            6.4,
+            3.4,
+            2.7,
+            1.8,
+            0.9
+          ],
+          "delta_t_c": 20.2,
+          "do_surf_mgl": 8.2,
+          "do_bot_mgl": 0.9
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_SP",
+      "lake_name": "Sparkling Lake",
+      "state": "WI",
+      "lat": 46.0077,
+      "lon": -89.7012,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 18.288,
+        "surface_area_m2": 583110.12,
+        "surface_area_ha": 58.31,
+        "volume_m3": 6427066.4,
+        "mean_depth_m": 11.022,
+        "effective_power_law_p": 0.659,
+        "n_hypso_levels": 13
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "SP"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 583110.12
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 530994.64
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 494813.7
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 466853.58
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 430512.72
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 395982.95
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 369005.24
+          },
+          {
+            "depth_m": 10.668,
+            "area_m2": 324003.22
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 285676.9
+          },
+          {
+            "depth_m": 13.716,
+            "area_m2": 249648.51
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 215828.97
+          },
+          {
+            "depth_m": 16.764,
+            "area_m2": 132310.9
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 60097.55
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/SP/SP_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2020-07-03",
+          "n_stratified_jul_aug_profiles_in_source": 172,
+          "n_depths": 19,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0
+          ],
+          "temp_c": [
+            27.1,
+            25.9,
+            25.5,
+            24.6,
+            22.2,
+            16.9,
+            12.9,
+            9.9,
+            8.8,
+            8.0,
+            7.2,
+            6.8,
+            6.2,
+            6.0,
+            5.8,
+            5.6,
+            5.5,
+            5.4,
+            5.3
+          ],
+          "do_mgl": [
+            8.0,
+            8.0,
+            8.1,
+            8.3,
+            8.6,
+            11.9,
+            12.7,
+            12.4,
+            11.9,
+            10.9,
+            9.4,
+            8.8,
+            7.7,
+            7.2,
+            6.9,
+            6.1,
+            5.2,
+            3.9,
+            0.0
+          ],
+          "delta_t_c": 21.8,
+          "do_surf_mgl": 8.0,
+          "do_bot_mgl": 0.0
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_AL",
+      "lake_name": "Allequash Lake",
+      "state": "WI",
+      "lat": 46.038,
+      "lon": -89.621,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 6.096,
+        "surface_area_m2": 1678997.14,
+        "surface_area_ha": 167.9,
+        "volume_m3": 4720734.2,
+        "mean_depth_m": 2.812,
+        "effective_power_law_p": 1.168,
+        "n_hypso_levels": 6
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "AL"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 1678997.14
+          },
+          {
+            "depth_m": 0.914,
+            "area_m2": 1317944.8
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 902720.33
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 622194.24
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 533720.21
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 294412.56
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/AL/AL_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2018-07-11",
+          "n_stratified_jul_aug_profiles_in_source": 161,
+          "n_depths": 8,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0
+          ],
+          "temp_c": [
+            25.0,
+            25.1,
+            25.1,
+            24.0,
+            18.4,
+            11.2,
+            7.7,
+            6.9
+          ],
+          "do_mgl": [
+            8.5,
+            8.4,
+            8.4,
+            7.9,
+            5.7,
+            0.3,
+            0.1,
+            0.1
+          ],
+          "delta_t_c": 18.1,
+          "do_surf_mgl": 8.5,
+          "do_bot_mgl": 0.1
+        }
+      }
+    },
+    {
+      "lake_id": "NTL_TB",
+      "lake_name": "Trout Bog",
+      "state": "WI",
+      "lat": 46.0413,
+      "lon": -89.6863,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NTL-LTER (North Temperate Lakes LTER)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 7.62,
+        "surface_area_m2": 10809.4,
+        "surface_area_ha": 1.08,
+        "volume_m3": 60140.6,
+        "mean_depth_m": 5.564,
+        "effective_power_law_p": 0.37,
+        "n_hypso_levels": 9
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "http_status": 200,
+        "format": "csv",
+        "schema": {
+          "columns": [
+            "LakeID",
+            "Depth_ft",
+            "Depth_m",
+            "area"
+          ],
+          "filter": {
+            "LakeID": "TB"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "area",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 10809.4
+          },
+          {
+            "depth_m": 2.134,
+            "area_m2": 10220.97
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 9246.99
+          },
+          {
+            "depth_m": 3.962,
+            "area_m2": 8220.74
+          },
+          {
+            "depth_m": 4.877,
+            "area_m2": 7317.19
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 6107.17
+          },
+          {
+            "depth_m": 6.401,
+            "area_m2": 5006.87
+          },
+          {
+            "depth_m": 7.01,
+            "area_m2": 3453.74
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 676.49
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/TB/TB_NTL_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2012-07-23",
+          "n_stratified_jul_aug_profiles_in_source": 175,
+          "n_depths": 8,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0
+          ],
+          "temp_c": [
+            30.0,
+            24.2,
+            13.5,
+            7.7,
+            5.5,
+            5.0,
+            4.8,
+            4.6
+          ],
+          "do_mgl": [
+            7.2,
+            5.9,
+            0.4,
+            0.2,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "delta_t_c": 25.4,
+          "do_surf_mgl": 7.2,
+          "do_bot_mgl": 0.1
+        }
+      }
+    },
+    {
+      "lake_id": "WVWA_FCR",
+      "lake_name": "Falling Creek Reservoir",
+      "state": "VA",
+      "lat": 37.3033,
+      "lon": -79.8375,
+      "lake_origin": "MAN-MADE",
+      "monitoring_program": "Virginia Reservoirs LTREB (Carey Lab / WVWA)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 9.3,
+        "surface_area_m2": 121371.0,
+        "surface_area_ha": 12.14,
+        "volume_m3": 321339.8,
+        "mean_depth_m": 2.648,
+        "effective_power_law_p": 2.513,
+        "n_hypso_levels": 31
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/CareyLabVT/Reservoirs/master/Data/DataAlreadyUploadedToEDI/EDIProductionFiles/MakeEMLBathymetry/2022/Bathymetry_comb.csv",
+        "http_status": 200,
+        "format": "csv",
+        "edi_doi": "10.6073/pasta/352735344150f7e77d2bc18b69a22412",
+        "schema": {
+          "columns": [
+            "Reservoir",
+            "Depth_m",
+            "SA_m2",
+            "Volume_layer_L",
+            "Volume_below_L"
+          ],
+          "filter": {
+            "Reservoir": "FCR"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "SA_m2",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 121371.0
+          },
+          {
+            "depth_m": 0.4,
+            "area_m2": 108827.0
+          },
+          {
+            "depth_m": 0.7,
+            "area_m2": 104251.0
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 92333.0
+          },
+          {
+            "depth_m": 1.3,
+            "area_m2": 86369.0
+          },
+          {
+            "depth_m": 1.6,
+            "area_m2": 73391.0
+          },
+          {
+            "depth_m": 1.9,
+            "area_m2": 68809.0
+          },
+          {
+            "depth_m": 2.3,
+            "area_m2": 60622.0
+          },
+          {
+            "depth_m": 2.6,
+            "area_m2": 51571.0
+          },
+          {
+            "depth_m": 2.9,
+            "area_m2": 43537.0
+          },
+          {
+            "depth_m": 3.2,
+            "area_m2": 36422.0
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 31654.0
+          },
+          {
+            "depth_m": 3.8,
+            "area_m2": 28470.0
+          },
+          {
+            "depth_m": 4.1,
+            "area_m2": 26203.0
+          },
+          {
+            "depth_m": 4.4,
+            "area_m2": 22516.0
+          },
+          {
+            "depth_m": 4.7,
+            "area_m2": 19945.0
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 16676.0
+          },
+          {
+            "depth_m": 5.3,
+            "area_m2": 14716.0
+          },
+          {
+            "depth_m": 5.6,
+            "area_m2": 12170.0
+          },
+          {
+            "depth_m": 5.9,
+            "area_m2": 10984.0
+          },
+          {
+            "depth_m": 6.2,
+            "area_m2": 9193.0
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 8360.0
+          },
+          {
+            "depth_m": 6.8,
+            "area_m2": 6612.0
+          },
+          {
+            "depth_m": 7.1,
+            "area_m2": 5728.0
+          },
+          {
+            "depth_m": 7.4,
+            "area_m2": 4000.0
+          },
+          {
+            "depth_m": 7.7,
+            "area_m2": 3291.0
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 1787.0
+          },
+          {
+            "depth_m": 8.3,
+            "area_m2": 1220.0
+          },
+          {
+            "depth_m": 8.7,
+            "area_m2": 503.0
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 62.0
+          },
+          {
+            "depth_m": 9.3,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/FCR/FCR_WVWA_LF_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2020-07-13",
+          "n_stratified_jul_aug_profiles_in_source": 49,
+          "n_depths": 22,
+          "depths_m": [
+            0.1,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.4,
+            3.5,
+            3.6,
+            3.7,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0
+          ],
+          "temp_c": [
+            26.7,
+            25.8,
+            25.8,
+            25.7,
+            25.6,
+            22.5,
+            19.3,
+            16.6,
+            16.3,
+            15.7,
+            15.1,
+            13.9,
+            12.7,
+            11.6,
+            10.8,
+            10.5,
+            10.4,
+            10.4,
+            10.3,
+            10.3,
+            10.3,
+            10.3
+          ],
+          "do_mgl": [
+            8.63,
+            8.43,
+            8.37,
+            8.38,
+            9.4,
+            12.15,
+            11.64,
+            6.75,
+            3.85,
+            2.72,
+            1.93,
+            1.04,
+            0.74,
+            0.6,
+            1.05,
+            1.45,
+            1.51,
+            1.43,
+            1.35,
+            1.32,
+            1.25,
+            1.25
+          ],
+          "delta_t_c": 16.4,
+          "do_surf_mgl": 8.63,
+          "do_bot_mgl": 1.25
+        }
+      }
+    },
+    {
+      "lake_id": "WVWA_BVR",
+      "lake_name": "Beaverdam Reservoir",
+      "state": "VA",
+      "lat": 37.313,
+      "lon": -79.816,
+      "lake_origin": "MAN-MADE",
+      "monitoring_program": "Virginia Reservoirs LTREB (Carey Lab / WVWA)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 13.0,
+        "surface_area_m2": 271000.0,
+        "surface_area_ha": 27.1,
+        "volume_m3": 1258454.6,
+        "mean_depth_m": 4.644,
+        "effective_power_law_p": 1.799,
+        "n_hypso_levels": 27
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/CareyLabVT/Reservoirs/master/Data/DataAlreadyUploadedToEDI/EDIProductionFiles/MakeEMLBathymetry/2025/Bathymetry_combined_Final.csv",
+        "http_status": 200,
+        "format": "csv",
+        "edi_doi": "10.6073/pasta/352735344150f7e77d2bc18b69a22412",
+        "schema": {
+          "columns": [
+            "Reservoir",
+            "Depth_m",
+            "SA_m2",
+            "Volume_layer_L",
+            "Volume_below_L",
+            "Flag_SA_m2",
+            "Flag_Volume_L"
+          ],
+          "filter": {
+            "Reservoir": "BVR"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "SA_m2",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 271000.0
+          },
+          {
+            "depth_m": 0.5,
+            "area_m2": 247048.11
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 229404.61
+          },
+          {
+            "depth_m": 1.5,
+            "area_m2": 212414.17
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 196076.78
+          },
+          {
+            "depth_m": 2.5,
+            "area_m2": 180562.84
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 161138.3
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 148635.64
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 136223.89
+          },
+          {
+            "depth_m": 4.5,
+            "area_m2": 123068.04
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 109925.8
+          },
+          {
+            "depth_m": 5.5,
+            "area_m2": 96791.52
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 86577.22
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 75692.66
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 67173.38
+          },
+          {
+            "depth_m": 7.5,
+            "area_m2": 61064.25
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 54657.65
+          },
+          {
+            "depth_m": 8.5,
+            "area_m2": 47133.12
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 41431.27
+          },
+          {
+            "depth_m": 9.5,
+            "area_m2": 35938.13
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 26927.59
+          },
+          {
+            "depth_m": 10.5,
+            "area_m2": 17748.1
+          },
+          {
+            "depth_m": 11.0,
+            "area_m2": 11800.23
+          },
+          {
+            "depth_m": 11.5,
+            "area_m2": 7635.91
+          },
+          {
+            "depth_m": 12.0,
+            "area_m2": 4633.17
+          },
+          {
+            "depth_m": 12.5,
+            "area_m2": 1706.87
+          },
+          {
+            "depth_m": 13.0,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/BVR/BVR_WVWA_LF_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": "2017_NLA17_VA-HP003_V1",
+        "representative_summer_profile": {
+          "date": "2021-08-23",
+          "n_stratified_jul_aug_profiles_in_source": 43,
+          "n_depths": 21,
+          "depths_m": [
+            0.1,
+            1.0,
+            2.0,
+            3.0,
+            3.1,
+            3.2,
+            3.3,
+            3.4,
+            3.5,
+            3.6,
+            3.7,
+            3.8,
+            3.9,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0
+          ],
+          "temp_c": [
+            26.6,
+            26.6,
+            26.6,
+            26.6,
+            26.4,
+            26.1,
+            25.1,
+            25.0,
+            24.9,
+            24.8,
+            24.7,
+            24.5,
+            24.5,
+            24.3,
+            20.5,
+            15.4,
+            12.7,
+            11.1,
+            10.1,
+            9.7,
+            9.4
+          ],
+          "do_mgl": [
+            8.97,
+            8.95,
+            8.93,
+            8.82,
+            8.65,
+            7.2,
+            5.11,
+            4.11,
+            3.7,
+            3.3,
+            2.88,
+            2.15,
+            1.71,
+            1.05,
+            0.22,
+            0.16,
+            0.14,
+            0.14,
+            0.13,
+            0.11,
+            0.12
+          ],
+          "delta_t_c": 17.2,
+          "do_surf_mgl": 8.97,
+          "do_bot_mgl": 0.12
+        }
+      }
+    },
+    {
+      "lake_id": "WVWA_CCR",
+      "lake_name": "Carvins Cove Reservoir",
+      "state": "VA",
+      "lat": 37.3697,
+      "lon": -79.958,
+      "lake_origin": "MAN-MADE",
+      "monitoring_program": "Virginia Reservoirs LTREB / Virginia DEQ (WQP)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 23.0,
+        "surface_area_m2": 2475798.96,
+        "surface_area_ha": 247.58,
+        "volume_m3": 23015439.4,
+        "mean_depth_m": 9.296,
+        "effective_power_law_p": 1.474,
+        "n_hypso_levels": 47
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/CareyLabVT/Reservoirs/master/Data/DataAlreadyUploadedToEDI/EDIProductionFiles/MakeEMLBathymetry/2025/Bathymetry_combined_Final.csv",
+        "http_status": 200,
+        "format": "csv",
+        "edi_doi": "10.6073/pasta/352735344150f7e77d2bc18b69a22412",
+        "schema": {
+          "columns": [
+            "Reservoir",
+            "Depth_m",
+            "SA_m2",
+            "Volume_layer_L",
+            "Volume_below_L",
+            "Flag_SA_m2",
+            "Flag_Volume_L"
+          ],
+          "filter": {
+            "Reservoir": "CCR"
+          },
+          "depth_col": "Depth_m",
+          "area_col": "SA_m2",
+          "depth_unit": "m",
+          "area_unit": "m2"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 2475798.96
+          },
+          {
+            "depth_m": 0.5,
+            "area_m2": 2401152.29
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 2330982.92
+          },
+          {
+            "depth_m": 1.5,
+            "area_m2": 2204406.16
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 2150528.01
+          },
+          {
+            "depth_m": 2.5,
+            "area_m2": 2098787.9
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 2016578.52
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 1961582.46
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 1908668.62
+          },
+          {
+            "depth_m": 4.5,
+            "area_m2": 1857837.01
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 1767988.51
+          },
+          {
+            "depth_m": 5.5,
+            "area_m2": 1711758.22
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 1656916.31
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 1557831.53
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 1500665.84
+          },
+          {
+            "depth_m": 7.5,
+            "area_m2": 1445640.16
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 1350596.86
+          },
+          {
+            "depth_m": 8.5,
+            "area_m2": 1293360.6
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 1237142.57
+          },
+          {
+            "depth_m": 9.5,
+            "area_m2": 1152014.74
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 1098682.68
+          },
+          {
+            "depth_m": 10.5,
+            "area_m2": 1047383.64
+          },
+          {
+            "depth_m": 11.0,
+            "area_m2": 942758.95
+          },
+          {
+            "depth_m": 11.5,
+            "area_m2": 892084.43
+          },
+          {
+            "depth_m": 12.0,
+            "area_m2": 843932.61
+          },
+          {
+            "depth_m": 12.5,
+            "area_m2": 722143.1
+          },
+          {
+            "depth_m": 13.0,
+            "area_m2": 667167.07
+          },
+          {
+            "depth_m": 13.5,
+            "area_m2": 618461.81
+          },
+          {
+            "depth_m": 14.0,
+            "area_m2": 544114.5
+          },
+          {
+            "depth_m": 14.5,
+            "area_m2": 506763.25
+          },
+          {
+            "depth_m": 15.0,
+            "area_m2": 473923.55
+          },
+          {
+            "depth_m": 15.5,
+            "area_m2": 430524.14
+          },
+          {
+            "depth_m": 16.0,
+            "area_m2": 400404.51
+          },
+          {
+            "depth_m": 16.5,
+            "area_m2": 373877.72
+          },
+          {
+            "depth_m": 17.0,
+            "area_m2": 326527.17
+          },
+          {
+            "depth_m": 17.5,
+            "area_m2": 300657.52
+          },
+          {
+            "depth_m": 18.0,
+            "area_m2": 275915.54
+          },
+          {
+            "depth_m": 18.5,
+            "area_m2": 222612.99
+          },
+          {
+            "depth_m": 19.0,
+            "area_m2": 187670.16
+          },
+          {
+            "depth_m": 19.5,
+            "area_m2": 156446.85
+          },
+          {
+            "depth_m": 20.0,
+            "area_m2": 58952.06
+          },
+          {
+            "depth_m": 20.5,
+            "area_m2": 48254.56
+          },
+          {
+            "depth_m": 21.0,
+            "area_m2": 38325.82
+          },
+          {
+            "depth_m": 21.5,
+            "area_m2": 5932.08
+          },
+          {
+            "depth_m": 22.0,
+            "area_m2": 3423.94
+          },
+          {
+            "depth_m": 22.5,
+            "area_m2": 1599.43
+          },
+          {
+            "depth_m": 23.0,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://www.waterqualitydata.us/data/Result/search?siteid=21VASWCB-4ACRV006.19&characteristicName=Temperature%2C+water&characteristicName=Dissolved+oxygen+%28DO%29&startDateLo=07-01-2023&startDateHi=07-10-2023&mimeType=csv&dataProfile=resultPhysChem",
+        "http_status": 200,
+        "format": "wqp_csv",
+        "schema": {
+          "station_id": "21VASWCB-4ACRV006.19",
+          "date_col": "ActivityStartDate",
+          "depth_col": "ActivityDepthHeightMeasure/MeasureValue",
+          "char_col": "CharacteristicName",
+          "value_col": "ResultMeasureValue"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2023-07-05",
+          "n_depths": 20,
+          "depths_m": [
+            0.3,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0
+          ],
+          "temp_c": [
+            26.91,
+            26.86,
+            26.69,
+            26.58,
+            22.38,
+            20.48,
+            17.1,
+            13.35,
+            12.19,
+            12.09,
+            11.99,
+            11.91,
+            11.85,
+            11.81,
+            11.79,
+            11.74,
+            11.71,
+            11.68,
+            11.61,
+            11.52
+          ],
+          "do_mgl": [
+            8.13,
+            8.13,
+            8.15,
+            8.14,
+            9.47,
+            9.33,
+            7.58,
+            5.23,
+            4.02,
+            3.88,
+            3.69,
+            3.62,
+            3.56,
+            3.45,
+            3.51,
+            3.75,
+            3.38,
+            3.21,
+            2.83,
+            1.82
+          ],
+          "delta_t_c": 15.39,
+          "do_surf_mgl": 8.13,
+          "do_bot_mgl": 1.82
+        }
+      }
+    },
+    {
+      "lake_id": "NEON_CRAM",
+      "lake_name": "Crampton Lake",
+      "state": "WI",
+      "lat": 46.2097,
+      "lon": -89.4737,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NEON (National Ecological Observatory Network) / FLARE",
+      "morphometry_summary": {
+        "z_max_hypso_m": 19.0,
+        "surface_area_m2": 258924.72,
+        "surface_area_ha": 25.89,
+        "volume_m3": 1331730.9,
+        "mean_depth_m": 5.143,
+        "effective_power_law_p": 2.694,
+        "n_hypso_levels": 39
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/FLARE-forecast/NEON-forecast-code/main/configuration/default/glm3_CRAM.nml",
+        "http_status": 200,
+        "format": "glm_nml",
+        "schema": {
+          "section": "&morphometry",
+          "elevation_array": "H (m ASL, ascending)",
+          "area_array": "A (m2, ascending)",
+          "depth_conversion": "depth_m = max(H) - H"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 258924.72
+          },
+          {
+            "depth_m": 0.5,
+            "area_m2": 250570.32
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 241422.25
+          },
+          {
+            "depth_m": 1.5,
+            "area_m2": 230037.27
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 213789.77
+          },
+          {
+            "depth_m": 2.5,
+            "area_m2": 191678.41
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 169216.84
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 153524.9
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 137328.22
+          },
+          {
+            "depth_m": 4.5,
+            "area_m2": 124871.75
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 111853.08
+          },
+          {
+            "depth_m": 5.5,
+            "area_m2": 100091.49
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 88977.33
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 77869.89
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 66752.67
+          },
+          {
+            "depth_m": 7.5,
+            "area_m2": 57385.03
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 50479.88
+          },
+          {
+            "depth_m": 8.5,
+            "area_m2": 44025.53
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 36997.26
+          },
+          {
+            "depth_m": 9.5,
+            "area_m2": 31584.1
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 27198.5
+          },
+          {
+            "depth_m": 10.5,
+            "area_m2": 22579.01
+          },
+          {
+            "depth_m": 11.0,
+            "area_m2": 19193.48
+          },
+          {
+            "depth_m": 11.5,
+            "area_m2": 16467.17
+          },
+          {
+            "depth_m": 12.0,
+            "area_m2": 14125.5
+          },
+          {
+            "depth_m": 12.5,
+            "area_m2": 12208.11
+          },
+          {
+            "depth_m": 13.0,
+            "area_m2": 10279.59
+          },
+          {
+            "depth_m": 13.5,
+            "area_m2": 8638.92
+          },
+          {
+            "depth_m": 14.0,
+            "area_m2": 6890.42
+          },
+          {
+            "depth_m": 14.5,
+            "area_m2": 5484.74
+          },
+          {
+            "depth_m": 15.0,
+            "area_m2": 4194.64
+          },
+          {
+            "depth_m": 15.5,
+            "area_m2": 2904.4
+          },
+          {
+            "depth_m": 16.0,
+            "area_m2": 2146.41
+          },
+          {
+            "depth_m": 16.5,
+            "area_m2": 1585.01
+          },
+          {
+            "depth_m": 17.0,
+            "area_m2": 1019.6
+          },
+          {
+            "depth_m": 17.5,
+            "area_m2": 467.7
+          },
+          {
+            "depth_m": 18.0,
+            "area_m2": 149.82
+          },
+          {
+            "depth_m": 18.5,
+            "area_m2": 10.4
+          },
+          {
+            "depth_m": 19.0,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/CRAM/CRAM_NEON_LF_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2021-07-13",
+          "n_stratified_jul_aug_profiles_in_source": 22,
+          "n_depths": 29,
+          "depths_m": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0
+          ],
+          "temp_c": [
+            24.2,
+            24.0,
+            23.9,
+            23.8,
+            23.3,
+            22.5,
+            20.6,
+            17.7,
+            14.7,
+            12.2,
+            10.6,
+            9.4,
+            8.5,
+            7.6,
+            7.1,
+            6.6,
+            6.2,
+            5.9,
+            5.6,
+            5.4,
+            5.3,
+            5.2,
+            5.1,
+            5.1,
+            5.1,
+            5.0,
+            5.0,
+            5.0,
+            5.0
+          ],
+          "do_mgl": [
+            8.1,
+            8.1,
+            8.0,
+            7.7,
+            8.3,
+            8.3,
+            9.8,
+            11.3,
+            11.8,
+            8.4,
+            9.4,
+            6.6,
+            5.1,
+            3.7,
+            2.8,
+            2.6,
+            2.4,
+            2.0,
+            1.2,
+            0.7,
+            0.2,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "delta_t_c": 19.2,
+          "do_surf_mgl": 8.1,
+          "do_bot_mgl": 0.1
+        }
+      }
+    },
+    {
+      "lake_id": "NEON_LIRO",
+      "lake_name": "Little Rock Lake",
+      "state": "WI",
+      "lat": 45.9983,
+      "lon": -89.7048,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NEON (National Ecological Observatory Network) / FLARE",
+      "morphometry_summary": {
+        "z_max_hypso_m": 10.0,
+        "surface_area_m2": 185890.0,
+        "surface_area_ha": 18.59,
+        "volume_m3": 554724.5,
+        "mean_depth_m": 2.984,
+        "effective_power_law_p": 2.351,
+        "n_hypso_levels": 13
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/FLARE-forecast/NEON-forecast-code/main/configuration/default/glm3_LIRO.nml",
+        "http_status": 200,
+        "format": "glm_nml",
+        "schema": {
+          "section": "&morphometry",
+          "elevation_array": "H (m ASL, ascending)",
+          "area_array": "A (m2, ascending)",
+          "depth_conversion": "depth_m = max(H) - H"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 185890.0
+          },
+          {
+            "depth_m": 0.1,
+            "area_m2": 175467.24
+          },
+          {
+            "depth_m": 0.6,
+            "area_m2": 159640.5
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 143813.8
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 101737.55
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 77701.28
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 53665.02
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 37773.74
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 21882.47
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 14786.16
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 7689.86
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 4445.38
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 1200.9
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/LIRO/LIRO_NEON_LF_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2022-07-11",
+          "n_stratified_jul_aug_profiles_in_source": 15,
+          "n_depths": 18,
+          "depths_m": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0
+          ],
+          "temp_c": [
+            24.5,
+            24.2,
+            24.0,
+            23.6,
+            22.4,
+            19.7,
+            19.6,
+            16.9,
+            13.5,
+            11.6,
+            10.0,
+            8.7,
+            7.7,
+            7.1,
+            6.6,
+            6.4,
+            6.2,
+            6.0
+          ],
+          "do_mgl": [
+            7.3,
+            7.1,
+            7.1,
+            9.2,
+            6.7,
+            6.7,
+            6.1,
+            6.7,
+            7.3,
+            6.6,
+            5.5,
+            3.6,
+            0.9,
+            0.2,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "delta_t_c": 18.5,
+          "do_surf_mgl": 7.3,
+          "do_bot_mgl": 0.1
+        }
+      }
+    },
+    {
+      "lake_id": "NEON_TOOK",
+      "lake_name": "Toolik Lake",
+      "state": "AK",
+      "lat": 68.6307,
+      "lon": -149.6106,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "NEON (National Ecological Observatory Network) / FLARE",
+      "morphometry_summary": {
+        "z_max_hypso_m": 25.4,
+        "surface_area_m2": 1489515.25,
+        "surface_area_ha": 148.95,
+        "volume_m3": 10965127.9,
+        "mean_depth_m": 7.362,
+        "effective_power_law_p": 2.45,
+        "n_hypso_levels": 28
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/FLARE-forecast/NEON-forecast-code/main/configuration/default/glm3_TOOK.nml",
+        "http_status": 200,
+        "format": "glm_nml",
+        "schema": {
+          "section": "&morphometry",
+          "elevation_array": "H (m ASL, ascending)",
+          "area_array": "A (m2, ascending)",
+          "depth_conversion": "depth_m = max(H) - H"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 1489515.25
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 1417009.76
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 1297368.07
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 1180883.92
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 1046153.79
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 908155.19
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 783952.79
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 668348.83
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 563945.13
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 472129.95
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 386009.69
+          },
+          {
+            "depth_m": 11.0,
+            "area_m2": 328676.84
+          },
+          {
+            "depth_m": 12.0,
+            "area_m2": 276429.67
+          },
+          {
+            "depth_m": 13.0,
+            "area_m2": 227951.14
+          },
+          {
+            "depth_m": 14.0,
+            "area_m2": 186518.29
+          },
+          {
+            "depth_m": 15.0,
+            "area_m2": 146444.98
+          },
+          {
+            "depth_m": 16.0,
+            "area_m2": 110846.58
+          },
+          {
+            "depth_m": 17.0,
+            "area_m2": 83819.98
+          },
+          {
+            "depth_m": 18.0,
+            "area_m2": 56592.74
+          },
+          {
+            "depth_m": 19.0,
+            "area_m2": 33401.97
+          },
+          {
+            "depth_m": 20.0,
+            "area_m2": 19945.55
+          },
+          {
+            "depth_m": 21.0,
+            "area_m2": 11489.26
+          },
+          {
+            "depth_m": 22.0,
+            "area_m2": 7415.33
+          },
+          {
+            "depth_m": 23.0,
+            "area_m2": 4304.13
+          },
+          {
+            "depth_m": 24.0,
+            "area_m2": 2495.59
+          },
+          {
+            "depth_m": 25.0,
+            "area_m2": 95.45
+          },
+          {
+            "depth_m": 25.3,
+            "area_m2": 95.45
+          },
+          {
+            "depth_m": 25.4,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/TOOK/TOOK_NEON_LF_2D.parquet",
+        "http_status": 200,
+        "format": "parquet",
+        "schema": {
+          "datetime_col": "datetime",
+          "depth_col": "depth",
+          "temp_col": "temp",
+          "do_col": "do",
+          "depth_unit": "m",
+          "temp_unit": "degC",
+          "do_unit": "mg/L"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2019-07-31",
+          "n_stratified_jul_aug_profiles_in_source": 21,
+          "n_depths": 42,
+          "depths_m": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            15.5,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0
+          ],
+          "temp_c": [
+            14.7,
+            14.7,
+            14.7,
+            14.7,
+            14.7,
+            14.7,
+            14.7,
+            14.7,
+            14.6,
+            14.6,
+            14.6,
+            14.6,
+            14.2,
+            14.0,
+            12.7,
+            11.6,
+            9.0,
+            8.6,
+            8.3,
+            8.0,
+            7.4,
+            7.1,
+            6.8,
+            6.7,
+            6.6,
+            6.6,
+            6.5,
+            6.5,
+            6.4,
+            6.4,
+            6.3,
+            6.3,
+            6.2,
+            6.2,
+            6.2,
+            6.1,
+            6.1,
+            6.1,
+            6.1,
+            6.0,
+            6.0,
+            6.0
+          ],
+          "do_mgl": [
+            9.1,
+            9.0,
+            8.8,
+            8.9,
+            8.9,
+            8.9,
+            8.8,
+            8.8,
+            8.8,
+            8.8,
+            8.8,
+            8.8,
+            8.8,
+            8.8,
+            9.1,
+            93.0,
+            9.5,
+            9.4,
+            9.3,
+            9.2,
+            8.9,
+            8.7,
+            8.6,
+            8.5,
+            8.6,
+            8.6,
+            8.6,
+            8.5,
+            8.5,
+            8.5,
+            8.4,
+            8.4,
+            8.3,
+            8.2,
+            8.2,
+            8.1,
+            8.1,
+            8.1,
+            7.9,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "delta_t_c": 8.7,
+          "do_surf_mgl": 9.1,
+          "do_bot_mgl": 0.2
+        }
+      }
+    },
+    {
+      "lake_id": "FLARE_SUNP",
+      "lake_name": "Lake Sunapee",
+      "state": "NH",
+      "lat": 43.395,
+      "lon": -72.053,
+      "lake_origin": "NATURAL",
+      "monitoring_program": "Lake Sunapee Protective Association / FLARE / NH DES (WQP)",
+      "morphometry_summary": {
+        "z_max_hypso_m": 34.513,
+        "surface_area_m2": 16934251.6,
+        "surface_area_ha": 1693.43,
+        "volume_m3": 207237989.3,
+        "mean_depth_m": 12.238,
+        "effective_power_law_p": 1.82,
+        "n_hypso_levels": 82
+      },
+      "bathymetry_source": {
+        "url": "https://raw.githubusercontent.com/FLARE-forecast/SUNP-forecast-code/main/configuration/UC_analysis/glm3_wAED.nml",
+        "http_status": 200,
+        "format": "glm_nml",
+        "schema": {
+          "section": "&morphometry",
+          "elevation_array": "H (m ASL, ascending)",
+          "area_array": "A (m2, ascending)",
+          "depth_conversion": "depth_m = max(H) - H"
+        },
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 16934251.6
+          },
+          {
+            "depth_m": 0.2,
+            "area_m2": 16885473.0
+          },
+          {
+            "depth_m": 0.3,
+            "area_m2": 16863779.0
+          },
+          {
+            "depth_m": 0.4,
+            "area_m2": 16844170.0
+          },
+          {
+            "depth_m": 0.5,
+            "area_m2": 16826128.0
+          },
+          {
+            "depth_m": 0.6,
+            "area_m2": 16804233.0
+          },
+          {
+            "depth_m": 0.7,
+            "area_m2": 16788809.0
+          },
+          {
+            "depth_m": 0.8,
+            "area_m2": 16760708.0
+          },
+          {
+            "depth_m": 0.9,
+            "area_m2": 16603406.0
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 16489737.0
+          },
+          {
+            "depth_m": 1.1,
+            "area_m2": 16349525.0
+          },
+          {
+            "depth_m": 1.2,
+            "area_m2": 16273655.0
+          },
+          {
+            "depth_m": 1.3,
+            "area_m2": 16203453.0
+          },
+          {
+            "depth_m": 1.4,
+            "area_m2": 16135107.0
+          },
+          {
+            "depth_m": 1.5,
+            "area_m2": 16071489.0
+          },
+          {
+            "depth_m": 1.6,
+            "area_m2": 16009460.0
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 15780918.01
+          },
+          {
+            "depth_m": 2.5,
+            "area_m2": 15510517.52
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 15234317.58
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 14951571.07
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 14691317.51
+          },
+          {
+            "depth_m": 4.5,
+            "area_m2": 14418854.85
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 14148319.14
+          },
+          {
+            "depth_m": 5.5,
+            "area_m2": 13863498.62
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 13576406.33
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 13285122.07
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 12988489.67
+          },
+          {
+            "depth_m": 7.5,
+            "area_m2": 12673823.36
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 12356310.56
+          },
+          {
+            "depth_m": 8.5,
+            "area_m2": 12013032.39
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 11644117.29
+          },
+          {
+            "depth_m": 9.5,
+            "area_m2": 11253594.96
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 10843023.87
+          },
+          {
+            "depth_m": 10.5,
+            "area_m2": 10365149.74
+          },
+          {
+            "depth_m": 11.0,
+            "area_m2": 9852960.63
+          },
+          {
+            "depth_m": 11.5,
+            "area_m2": 9274820.72
+          },
+          {
+            "depth_m": 12.0,
+            "area_m2": 8623779.46
+          },
+          {
+            "depth_m": 12.5,
+            "area_m2": 8028820.97
+          },
+          {
+            "depth_m": 13.0,
+            "area_m2": 7476296.01
+          },
+          {
+            "depth_m": 13.5,
+            "area_m2": 6928267.27
+          },
+          {
+            "depth_m": 14.0,
+            "area_m2": 6468883.43
+          },
+          {
+            "depth_m": 14.5,
+            "area_m2": 6016348.72
+          },
+          {
+            "depth_m": 15.0,
+            "area_m2": 5579849.98
+          },
+          {
+            "depth_m": 15.5,
+            "area_m2": 5158332.45
+          },
+          {
+            "depth_m": 16.0,
+            "area_m2": 4796077.17
+          },
+          {
+            "depth_m": 16.5,
+            "area_m2": 4414109.5
+          },
+          {
+            "depth_m": 17.0,
+            "area_m2": 4050485.07
+          },
+          {
+            "depth_m": 17.5,
+            "area_m2": 3653258.98
+          },
+          {
+            "depth_m": 18.0,
+            "area_m2": 3264022.98
+          },
+          {
+            "depth_m": 18.5,
+            "area_m2": 2978076.71
+          },
+          {
+            "depth_m": 19.0,
+            "area_m2": 2723309.9
+          },
+          {
+            "depth_m": 19.5,
+            "area_m2": 2485285.6
+          },
+          {
+            "depth_m": 20.0,
+            "area_m2": 2234911.89
+          },
+          {
+            "depth_m": 20.5,
+            "area_m2": 1988527.32
+          },
+          {
+            "depth_m": 21.0,
+            "area_m2": 1740820.93
+          },
+          {
+            "depth_m": 21.5,
+            "area_m2": 1505854.4
+          },
+          {
+            "depth_m": 22.0,
+            "area_m2": 1283337.0
+          },
+          {
+            "depth_m": 22.5,
+            "area_m2": 1088626.88
+          },
+          {
+            "depth_m": 23.0,
+            "area_m2": 925704.71
+          },
+          {
+            "depth_m": 23.5,
+            "area_m2": 797467.7
+          },
+          {
+            "depth_m": 24.0,
+            "area_m2": 676930.04
+          },
+          {
+            "depth_m": 24.5,
+            "area_m2": 575947.58
+          },
+          {
+            "depth_m": 25.0,
+            "area_m2": 483528.22
+          },
+          {
+            "depth_m": 25.5,
+            "area_m2": 401221.98
+          },
+          {
+            "depth_m": 26.0,
+            "area_m2": 327112.06
+          },
+          {
+            "depth_m": 26.5,
+            "area_m2": 269137.83
+          },
+          {
+            "depth_m": 27.0,
+            "area_m2": 214836.64
+          },
+          {
+            "depth_m": 27.5,
+            "area_m2": 168576.25
+          },
+          {
+            "depth_m": 28.0,
+            "area_m2": 133941.81
+          },
+          {
+            "depth_m": 28.5,
+            "area_m2": 105037.52
+          },
+          {
+            "depth_m": 29.0,
+            "area_m2": 79030.42
+          },
+          {
+            "depth_m": 29.5,
+            "area_m2": 62734.14
+          },
+          {
+            "depth_m": 30.0,
+            "area_m2": 51853.62
+          },
+          {
+            "depth_m": 30.5,
+            "area_m2": 41551.19
+          },
+          {
+            "depth_m": 31.0,
+            "area_m2": 33207.82
+          },
+          {
+            "depth_m": 31.5,
+            "area_m2": 25205.89
+          },
+          {
+            "depth_m": 32.0,
+            "area_m2": 7254.81
+          },
+          {
+            "depth_m": 32.5,
+            "area_m2": 158.89
+          },
+          {
+            "depth_m": 33.0,
+            "area_m2": 64.23
+          },
+          {
+            "depth_m": 33.5,
+            "area_m2": 38.88
+          },
+          {
+            "depth_m": 34.0,
+            "area_m2": 16.9
+          },
+          {
+            "depth_m": 34.513,
+            "area_m2": 1.0
+          }
+        ]
+      },
+      "profile_source": {
+        "url": "https://www.waterqualitydata.us/data/Result/search?siteid=11113300-SUNSUN2D&characteristicName=Temperature%2C+water&characteristicName=Dissolved+oxygen+%28DO%29&startDateLo=08-01-2021&startDateHi=08-31-2021&mimeType=csv&dataProfile=resultPhysChem",
+        "http_status": 200,
+        "format": "wqp_csv",
+        "schema": {
+          "station_id": "11113300-SUNSUN2D",
+          "date_col": "ActivityStartDate",
+          "depth_col": "ActivityDepthHeightMeasure/MeasureValue",
+          "char_col": "CharacteristicName",
+          "value_col": "ResultMeasureValue"
+        },
+        "epa_nla_matched_visit_key": null,
+        "representative_summer_profile": {
+          "date": "2021-08-16",
+          "n_depths": 32,
+          "depths_m": [
+            0.39,
+            0.66,
+            1.96,
+            3.08,
+            4.1,
+            5.05,
+            6.1,
+            7.02,
+            8.08,
+            9.11,
+            10.09,
+            11.01,
+            12.02,
+            13.05,
+            14.06,
+            15.0,
+            16.08,
+            17.04,
+            18.13,
+            19.02,
+            20.13,
+            21.14,
+            22.16,
+            23.11,
+            24.31,
+            24.76,
+            26.09,
+            27.06,
+            27.98,
+            29.16,
+            30.33,
+            30.34
+          ],
+          "temp_c": [
+            24.1,
+            24.1,
+            24.1,
+            24.1,
+            24.1,
+            24.1,
+            21.2,
+            20.2,
+            18.7,
+            15.3,
+            12.8,
+            11.9,
+            11.0,
+            10.1,
+            9.8,
+            9.4,
+            9.2,
+            8.9,
+            8.8,
+            8.8,
+            8.7,
+            8.5,
+            8.5,
+            8.5,
+            8.4,
+            8.4,
+            8.3,
+            8.3,
+            8.2,
+            8.1,
+            8.0,
+            8.0
+          ],
+          "do_mgl": [
+            8.21,
+            8.22,
+            8.22,
+            8.21,
+            8.22,
+            8.22,
+            8.5,
+            8.47,
+            8.42,
+            9.18,
+            9.27,
+            9.1,
+            8.84,
+            8.48,
+            8.39,
+            8.25,
+            7.9,
+            7.72,
+            7.4,
+            7.31,
+            7.27,
+            7.25,
+            6.93,
+            6.86,
+            6.91,
+            6.86,
+            6.76,
+            6.58,
+            5.98,
+            5.28,
+            5.09,
+            5.21
+          ],
+          "delta_t_c": 16.1,
+          "do_surf_mgl": 8.21,
+          "do_bot_mgl": 5.21
+        }
+      }
+    }
+  ]
+}

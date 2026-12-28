@@ -1,0 +1,1578 @@
+{
+  "metadata": {
+    "purpose": "Historical lake mixing and hypolimnetic oxygenation (HOx) field cases with observed vertical (z, T, DO) profiles and basin morphometry",
+    "verification_date": "2026-12-26",
+    "n_cases": 5,
+    "all_dois_verified_via": "Crossref REST API (2026-12-26)",
+    "data_sources": "Observed vertical (z, T, DO) profiles and measured hypsographies compiled from public repositories (CareyLabVT / EDI, NTL-LTER / LakeBeD-US, U.S. Water Quality Portal, and Eawag Datalakes)."
+  },
+  "cases": [
+    {
+      "case_id": "FCR_VA_USA",
+      "lake_name": "Falling Creek Reservoir (FCR)",
+      "location": "Vinton, Virginia, USA",
+      "lat": 37.3033,
+      "lon": -79.8375,
+      "intervention_type": "Side-stream supersaturation hypolimnetic oxygenation (HOx)",
+      "intervention_category": "HOx_external_O2_success",
+      "morphometry": {
+        "z_max_m": 9.3,
+        "surface_area_ha": 12.14,
+        "surface_area_m2": 121371.0,
+        "mean_depth_m": 2.54,
+        "volume_m3": 308836.0,
+        "has_measured_hypsography": true,
+        "hypsography_source_url": "https://raw.githubusercontent.com/CareyLabVT/Reservoirs/master/Data/DataAlreadyUploadedToEDI/EDIProductionFiles/MakeEMLBathymetry/2022/Bathymetry_comb.csv",
+        "hypsography_edi_doi": "10.6073/pasta/352735344150f7e77d2bc18b69a22412",
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 121371.0
+          },
+          {
+            "depth_m": 0.4,
+            "area_m2": 108827.0
+          },
+          {
+            "depth_m": 0.7,
+            "area_m2": 104251.0
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 92333.0
+          },
+          {
+            "depth_m": 1.3,
+            "area_m2": 86369.0
+          },
+          {
+            "depth_m": 1.6,
+            "area_m2": 73391.0
+          },
+          {
+            "depth_m": 1.9,
+            "area_m2": 68809.0
+          },
+          {
+            "depth_m": 2.3,
+            "area_m2": 60622.0
+          },
+          {
+            "depth_m": 2.6,
+            "area_m2": 51571.0
+          },
+          {
+            "depth_m": 2.9,
+            "area_m2": 43537.0
+          },
+          {
+            "depth_m": 3.2,
+            "area_m2": 36422.0
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 31654.0
+          },
+          {
+            "depth_m": 3.8,
+            "area_m2": 28470.0
+          },
+          {
+            "depth_m": 4.1,
+            "area_m2": 26203.0
+          },
+          {
+            "depth_m": 4.4,
+            "area_m2": 22516.0
+          },
+          {
+            "depth_m": 4.7,
+            "area_m2": 19945.0
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 16676.0
+          },
+          {
+            "depth_m": 5.3,
+            "area_m2": 14716.0
+          },
+          {
+            "depth_m": 5.6,
+            "area_m2": 12170.0
+          },
+          {
+            "depth_m": 5.9,
+            "area_m2": 10984.0
+          },
+          {
+            "depth_m": 6.2,
+            "area_m2": 9193.0
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 8360.0
+          },
+          {
+            "depth_m": 6.8,
+            "area_m2": 6612.0
+          },
+          {
+            "depth_m": 7.1,
+            "area_m2": 5728.0
+          },
+          {
+            "depth_m": 7.4,
+            "area_m2": 4000.0
+          },
+          {
+            "depth_m": 7.7,
+            "area_m2": 3291.0
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 1787.0
+          },
+          {
+            "depth_m": 8.3,
+            "area_m2": 1220.0
+          },
+          {
+            "depth_m": 8.7,
+            "area_m2": 503.0
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 62.0
+          },
+          {
+            "depth_m": 9.3,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profiles": {
+        "pre_intervention_or_anoxic": {
+          "date": "2014-08-04",
+          "hox_o2_kg_per_day": 0.0,
+          "n_depths": 11,
+          "depths_m": [
+            0.1,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            9.2
+          ],
+          "temp_c": [
+            23.715,
+            23.393,
+            22.792,
+            21.467,
+            16.412,
+            12.304,
+            11.373,
+            11.291,
+            11.259,
+            11.158,
+            11.123
+          ],
+          "do_mgl": [
+            8.201,
+            8.053,
+            7.634,
+            5.751,
+            1.93,
+            4.226,
+            6.093,
+            5.758,
+            2.905,
+            0.245,
+            0.21
+          ],
+          "condition_label": "HOx OFF (0 kg O2/d) during experimental anoxia manipulation (summer stratified, anoxic hypolimnion)",
+          "source_urls": [
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/CleanedObsTemp.csv",
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/CleanedObsOxy.csv",
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/Calc_HOX_flow_DO_20190916.csv"
+          ],
+          "unit_conversion_note": "CleanedObsOxy.csv reports OXY_oxy in mmol O2/m3 (GLM-AED units); converted to mg/L via exact factor 0.032 mg/mmol."
+        },
+        "post_intervention_or_active": {
+          "date": "2013-08-28",
+          "hox_o2_kg_per_day": 25.0,
+          "n_depths": 11,
+          "depths_m": [
+            0.1,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            9.2
+          ],
+          "temp_c": [
+            23.742,
+            23.736,
+            21.764,
+            18.865,
+            14.659,
+            12.49,
+            12.326,
+            12.249,
+            12.201,
+            12.152,
+            12.145
+          ],
+          "do_mgl": [
+            8.121,
+            8.172,
+            8.702,
+            4.543,
+            1.219,
+            7.23,
+            7.327,
+            7.391,
+            7.4,
+            7.412,
+            7.401
+          ],
+          "condition_label": "HOx ON (25 kg O2/d side-stream supersaturation) maintaining oxic cold hypolimnion",
+          "source_urls": [
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/CleanedObsTemp.csv",
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/CleanedObsOxy.csv",
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/Calc_HOX_flow_DO_20190916.csv"
+          ]
+        },
+        "additional_active_profile": {
+          "date": "2014-07-02",
+          "hox_o2_kg_per_day": 20.0,
+          "n_depths": 11,
+          "depths_m": [
+            0.1,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            9.2
+          ],
+          "temp_c": [
+            26.566,
+            25.667,
+            23.463,
+            18.128,
+            13.434,
+            11.068,
+            10.316,
+            10.284,
+            10.284,
+            10.266,
+            10.244
+          ],
+          "do_mgl": [
+            8.188,
+            8.481,
+            9.853,
+            6.655,
+            4.243,
+            4.298,
+            4.684,
+            4.691,
+            4.646,
+            4.669,
+            4.625
+          ],
+          "condition_label": "HOx ON (20 kg O2/d) early-summer active oxygenation prior to August 2014 shutoff",
+          "source_urls": [
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/CleanedObsTemp.csv",
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/CleanedObsOxy.csv",
+            "https://raw.githubusercontent.com/CareyLabVT/FCR-GLM/master/FCR_2013_2019GLMHistoricalRun_GLMv3beta/field_data/Calc_HOX_flow_DO_20190916.csv"
+          ]
+        }
+      },
+      "engineering_history_and_outcome": "Operated by the Western Virginia Water Authority (WVWA) and Virginia Tech since 2013 using a side-stream supersaturation (SSS) HOx system. Controlled whole-ecosystem ON/OFF manipulations (2013\u20132019) proved that injecting external dissolved O2 directly into the hypolimnion restored bottom DO from 0.21 mg/L (HOx OFF, 2014-08-04) to 4.63\u20137.40 mg/L (HOx ON, 2014-07-02 / 2013-08-28) without disrupting thermal stratification (hypolimnetic T preserved at 10.2\u201312.1 C), while suppressing internal iron, manganese, phosphorus, and methane release.",
+      "theoretical_relevance": "Direct field proof that when a stratified eutrophic reservoir lies in the conservative-mixing infeasible regime, external O2 addition (HOx) bypasses the mixing-induced thermal penalty and restores cold-water refuge.",
+      "references": [
+        {
+          "citation": "Gerling, A.B., Browne, R.G., Gantzer, P.A., Mobley, M.H., Little, J.C., Carey, C.C., 2014. First report of the successful operation of a side stream supersaturation hypolimnetic oxygenation system in a eutrophic, shallow reservoir. Water Research 67, 129-143.",
+          "doi": "10.1016/j.watres.2014.09.002"
+        },
+        {
+          "citation": "Gerling, A.B., Munger, Z.W., Doubek, J.P., Hamre, K.D., Gantzer, P.A., Little, J.C., Carey, C.C., 2016. Whole-catchment manipulations of internal and external loading reveal the sensitivity of a century-old reservoir to hypoxia. Ecosystems 19(3), 555-571.",
+          "doi": "10.1007/s10021-015-9951-0"
+        },
+        {
+          "citation": "Hounshell, A.G., McClure, R.P., Lofton, M.E., Carey, C.C., 2021. Whole-ecosystem oxygenation experiments reveal substantially greater hypolimnetic methane concentrations in reservoirs during anoxia. Limnology and Oceanography Letters 6(1), 33-42.",
+          "doi": "10.1002/lol2.10173"
+        }
+      ]
+    },
+    {
+      "case_id": "CRYSTAL_WI_USA",
+      "lake_name": "Crystal Lake",
+      "location": "Vilas County, Wisconsin, USA (NTL-LTER)",
+      "lat": 46.0028,
+      "lon": -89.6122,
+      "intervention_type": "Whole-lake mechanical destratification via Gradual Entrainment Lake Inverters (GELIs)",
+      "intervention_category": "Destratification_thermal_penalty_confirmed",
+      "morphometry": {
+        "z_max_m": 20.4,
+        "surface_area_ha": 37.92,
+        "surface_area_m2": 379176.1,
+        "mean_depth_m": 11.4,
+        "has_measured_hypsography": true,
+        "hypsography_source_url": "https://raw.githubusercontent.com/hdugan/NTLlakeloads/master/data-raw/NTL_bathymetry.csv",
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 379176.13
+          },
+          {
+            "depth_m": 1.524,
+            "area_m2": 346326.5
+          },
+          {
+            "depth_m": 3.048,
+            "area_m2": 281138.82
+          },
+          {
+            "depth_m": 4.572,
+            "area_m2": 266127.24
+          },
+          {
+            "depth_m": 6.096,
+            "area_m2": 256061.73
+          },
+          {
+            "depth_m": 7.62,
+            "area_m2": 245589.0
+          },
+          {
+            "depth_m": 9.144,
+            "area_m2": 230371.84
+          },
+          {
+            "depth_m": 10.668,
+            "area_m2": 209112.09
+          },
+          {
+            "depth_m": 12.192,
+            "area_m2": 179551.24
+          },
+          {
+            "depth_m": 13.716,
+            "area_m2": 145943.44
+          },
+          {
+            "depth_m": 15.24,
+            "area_m2": 113232.01
+          },
+          {
+            "depth_m": 16.764,
+            "area_m2": 85596.27
+          },
+          {
+            "depth_m": 18.288,
+            "area_m2": 56069.84
+          },
+          {
+            "depth_m": 19.812,
+            "area_m2": 21396.41
+          }
+        ]
+      },
+      "profiles": {
+        "pre_intervention_or_anoxic": {
+          "date": "2011-08-24",
+          "n_depths": 19,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0
+          ],
+          "temp_c": [
+            22.7,
+            22.6,
+            22.5,
+            22.5,
+            22.5,
+            22.5,
+            22.5,
+            22.4,
+            15.6,
+            12.4,
+            10.1,
+            8.8,
+            7.7,
+            7.0,
+            6.6,
+            6.3,
+            6.2,
+            6.1,
+            6.0
+          ],
+          "do_mgl": [
+            8.4,
+            8.4,
+            8.4,
+            8.4,
+            8.4,
+            8.4,
+            8.4,
+            8.4,
+            11.9,
+            11.9,
+            11.9,
+            11.7,
+            11.1,
+            9.0,
+            7.1,
+            6.5,
+            5.0,
+            3.8,
+            2.8
+          ],
+          "condition_label": "Pre-mixing natural summer stratification (Aug 2011; cold hypolimnion 6.0-8.8 C, bottom DO 2.8 mg/L at 18 m)",
+          "source_urls": [
+            "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/CR/CR_NTL_2D.parquet"
+          ],
+          "epa_nla_corroboration": "2007_NLA06608-1166_V1 (sampled 2007-08-14, z=0-17 m, T=23.9->7.2 C, DO=8.3->5.4 mg/L)"
+        },
+        "post_intervention_or_active": {
+          "date": "2012-08-22",
+          "n_depths": 19,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0
+          ],
+          "temp_c": [
+            22.6,
+            22.4,
+            22.2,
+            22.0,
+            21.9,
+            21.9,
+            21.8,
+            21.7,
+            21.7,
+            21.5,
+            21.5,
+            21.5,
+            21.4,
+            21.4,
+            21.4,
+            21.3,
+            21.4,
+            21.3,
+            21.3
+          ],
+          "do_mgl": [
+            8.3,
+            8.3,
+            8.2,
+            8.2,
+            8.0,
+            7.9,
+            7.8,
+            7.7,
+            7.6,
+            7.1,
+            7.1,
+            6.6,
+            6.5,
+            6.4,
+            6.0,
+            5.7,
+            5.6,
+            5.6,
+            5.2
+          ],
+          "condition_label": "During GELI whole-lake artificial mechanical mixing Year 1 (Aug 2012; bottom DO raised to 5.2 mg/L, but hypolimnion warmed from 6.0 C to 21.3 C!)",
+          "source_urls": [
+            "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/CR/CR_NTL_2D.parquet"
+          ]
+        },
+        "additional_active_profile": {
+          "date": "2013-08-21",
+          "n_depths": 19,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0
+          ],
+          "temp_c": [
+            22.9,
+            22.8,
+            22.7,
+            22.0,
+            21.7,
+            21.3,
+            20.8,
+            20.7,
+            20.5,
+            20.2,
+            20.0,
+            19.9,
+            19.7,
+            19.6,
+            19.5,
+            19.3,
+            19.2,
+            19.2,
+            19.1
+          ],
+          "do_mgl": [
+            8.6,
+            8.6,
+            8.6,
+            8.5,
+            8.6,
+            8.5,
+            8.1,
+            8.1,
+            8.1,
+            7.8,
+            7.2,
+            7.0,
+            6.5,
+            5.8,
+            5.4,
+            4.6,
+            4.4,
+            4.1,
+            3.9
+          ],
+          "condition_label": "During GELI whole-lake artificial mechanical mixing Year 2 (Aug 2013; hypolimnion warmed to 19.1-20.0 C)",
+          "source_urls": [
+            "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/CR/CR_NTL_2D.parquet"
+          ]
+        },
+        "post_experiment_recovery": {
+          "date": "2014-08-28",
+          "n_depths": 19,
+          "depths_m": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0
+          ],
+          "temp_c": [
+            21.3,
+            21.4,
+            21.4,
+            21.4,
+            21.4,
+            21.2,
+            21.1,
+            20.2,
+            14.3,
+            12.0,
+            10.5,
+            9.1,
+            8.0,
+            7.5,
+            6.9,
+            6.8,
+            6.6,
+            6.5,
+            6.5
+          ],
+          "do_mgl": [
+            8.9,
+            8.9,
+            8.8,
+            8.8,
+            8.8,
+            8.9,
+            8.9,
+            10.3,
+            12.5,
+            12.4,
+            12.0,
+            11.8,
+            9.3,
+            7.6,
+            4.7,
+            3.9,
+            2.7,
+            1.8,
+            1.4
+          ],
+          "condition_label": "Post-experiment natural stratification recovery (Aug 2014; hypolimnion returns to 6.5 C, bottom DO 1.4 mg/L)",
+          "source_urls": [
+            "https://huggingface.co/datasets/eco-kgml/LakeBeD-US-CSE/resolve/main/Data/LowFrequency/CR/CR_NTL_2D.parquet"
+          ]
+        }
+      },
+      "engineering_history_and_outcome": "In summers 2012 and 2013, UW-Madison researchers deployed Gradual Entrainment Lake Inverters (GELIs) to mechanically destratify oligotrophic Crystal Lake in a whole-lake manipulation targeting invasive cold-water rainbow smelt (Osmerus mordax). Mechanical mixing homogenized the water column and elevated bottom DO from 2.8 mg/L (Aug 2011) to 5.2 mg/L (Aug 2012), but simultaneously warmed bottom waters from 6.0 C to 21.3 C (+15.3 C), completely eliminating the cold-water thermal refuge and driving annual rainbow smelt mortality from ~40% to ~90% (Lawson et al., 2015).",
+      "theoretical_relevance": "Textbook whole-lake empirical confirmation of the conservative-mixing thermal-penalty theorem: mechanical redistribution of epilimnetic oxygen into the hypolimnion necessarily co-transports epilimnetic heat, destroying cold-water thermal habitat.",
+      "references": [
+        {
+          "citation": "Lawson, Z.J., Vander Zanden, M.J., Smith, C.A., Heald, E., Hrabik, T.R., Carpenter, S.R., 2015. Experimental mixing of a north-temperate lake: testing the thermal limits of a cold-water invasive fish. Canadian Journal of Fisheries and Aquatic Sciences 72(6), 926-937.",
+          "doi": "10.1139/cjfas-2014-0346"
+        }
+      ]
+    },
+    {
+      "case_id": "CCR_VA_USA",
+      "lake_name": "Carvins Cove Reservoir (CCR)",
+      "location": "Roanoke County, Virginia, USA",
+      "lat": 37.3697,
+      "lon": -79.958,
+      "intervention_type": "Deep linear bubble-plume hypolimnetic oxygenation (pure O2)",
+      "intervention_category": "HOx_induced_HOD_sizing_case",
+      "morphometry": {
+        "z_max_m": 23.0,
+        "surface_area_ha": 247.58,
+        "surface_area_m2": 2475799.0,
+        "volume_m3": 21800000.0,
+        "has_measured_hypsography": true,
+        "hypsography_source_url": "https://raw.githubusercontent.com/CareyLabVT/Reservoirs/master/Data/DataAlreadyUploadedToEDI/EDIProductionFiles/MakeEMLBathymetry/2025/Bathymetry_combined_Final.csv",
+        "hypsography_edi_doi": "10.6073/pasta/352735344150f7e77d2bc18b69a22412",
+        "hypsography": [
+          {
+            "depth_m": 0.0,
+            "area_m2": 2475798.96
+          },
+          {
+            "depth_m": 0.5,
+            "area_m2": 2401152.29
+          },
+          {
+            "depth_m": 1.0,
+            "area_m2": 2330982.92
+          },
+          {
+            "depth_m": 1.5,
+            "area_m2": 2204406.16
+          },
+          {
+            "depth_m": 2.0,
+            "area_m2": 2150528.01
+          },
+          {
+            "depth_m": 2.5,
+            "area_m2": 2098787.9
+          },
+          {
+            "depth_m": 3.0,
+            "area_m2": 2016578.52
+          },
+          {
+            "depth_m": 3.5,
+            "area_m2": 1961582.46
+          },
+          {
+            "depth_m": 4.0,
+            "area_m2": 1908668.62
+          },
+          {
+            "depth_m": 4.5,
+            "area_m2": 1857837.01
+          },
+          {
+            "depth_m": 5.0,
+            "area_m2": 1767988.51
+          },
+          {
+            "depth_m": 5.5,
+            "area_m2": 1711758.22
+          },
+          {
+            "depth_m": 6.0,
+            "area_m2": 1656916.31
+          },
+          {
+            "depth_m": 6.5,
+            "area_m2": 1557831.53
+          },
+          {
+            "depth_m": 7.0,
+            "area_m2": 1500665.84
+          },
+          {
+            "depth_m": 7.5,
+            "area_m2": 1445640.16
+          },
+          {
+            "depth_m": 8.0,
+            "area_m2": 1350596.86
+          },
+          {
+            "depth_m": 8.5,
+            "area_m2": 1293360.6
+          },
+          {
+            "depth_m": 9.0,
+            "area_m2": 1237142.57
+          },
+          {
+            "depth_m": 9.5,
+            "area_m2": 1152014.74
+          },
+          {
+            "depth_m": 10.0,
+            "area_m2": 1098682.68
+          },
+          {
+            "depth_m": 10.5,
+            "area_m2": 1047383.64
+          },
+          {
+            "depth_m": 11.0,
+            "area_m2": 942758.95
+          },
+          {
+            "depth_m": 11.5,
+            "area_m2": 892084.43
+          },
+          {
+            "depth_m": 12.0,
+            "area_m2": 843932.61
+          },
+          {
+            "depth_m": 12.5,
+            "area_m2": 722143.1
+          },
+          {
+            "depth_m": 13.0,
+            "area_m2": 667167.07
+          },
+          {
+            "depth_m": 13.5,
+            "area_m2": 618461.81
+          },
+          {
+            "depth_m": 14.0,
+            "area_m2": 544114.5
+          },
+          {
+            "depth_m": 14.5,
+            "area_m2": 506763.25
+          },
+          {
+            "depth_m": 15.0,
+            "area_m2": 473923.55
+          },
+          {
+            "depth_m": 15.5,
+            "area_m2": 430524.14
+          },
+          {
+            "depth_m": 16.0,
+            "area_m2": 400404.51
+          },
+          {
+            "depth_m": 16.5,
+            "area_m2": 373877.72
+          },
+          {
+            "depth_m": 17.0,
+            "area_m2": 326527.17
+          },
+          {
+            "depth_m": 17.5,
+            "area_m2": 300657.52
+          },
+          {
+            "depth_m": 18.0,
+            "area_m2": 275915.54
+          },
+          {
+            "depth_m": 18.5,
+            "area_m2": 222612.99
+          },
+          {
+            "depth_m": 19.0,
+            "area_m2": 187670.16
+          },
+          {
+            "depth_m": 19.5,
+            "area_m2": 156446.85
+          },
+          {
+            "depth_m": 20.0,
+            "area_m2": 58952.06
+          },
+          {
+            "depth_m": 20.5,
+            "area_m2": 48254.56
+          },
+          {
+            "depth_m": 21.0,
+            "area_m2": 38325.82
+          },
+          {
+            "depth_m": 21.5,
+            "area_m2": 5932.08
+          },
+          {
+            "depth_m": 22.0,
+            "area_m2": 3423.94
+          },
+          {
+            "depth_m": 22.5,
+            "area_m2": 1599.43
+          },
+          {
+            "depth_m": 23.0,
+            "area_m2": 0.0
+          }
+        ]
+      },
+      "profiles": {
+        "pre_intervention_or_anoxic": {
+          "date": "2023-07-05",
+          "station_id": "21VASWCB-4ACRV006.19",
+          "n_depths": 20,
+          "depths_m": [
+            0.3,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0
+          ],
+          "temp_c": [
+            26.91,
+            26.86,
+            26.69,
+            26.58,
+            22.38,
+            20.48,
+            17.1,
+            13.35,
+            12.19,
+            12.09,
+            11.99,
+            11.91,
+            11.85,
+            11.81,
+            11.79,
+            11.74,
+            11.71,
+            11.68,
+            11.61,
+            11.52
+          ],
+          "do_mgl": [
+            8.13,
+            8.13,
+            8.15,
+            8.14,
+            9.47,
+            9.33,
+            7.58,
+            5.23,
+            4.02,
+            3.88,
+            3.69,
+            3.62,
+            3.56,
+            3.45,
+            3.51,
+            3.75,
+            3.38,
+            3.21,
+            2.83,
+            1.82
+          ],
+          "condition_label": "Summer stratified profile (Virginia DEQ / WQP) showing strong thermal gradient (26.9->11.5 C) and hypolimnetic hypoxia (DO 1.8 mg/L at 19 m)",
+          "source_urls": [
+            "https://www.waterqualitydata.us/data/Result/search?siteid=21VASWCB-4ACRV006.19&characteristicName=Temperature%2C+water&characteristicName=Dissolved+oxygen+%28DO%29&startDateLo=07-01-2023&startDateHi=07-10-2023&mimeType=csv&dataProfile=resultPhysChem"
+          ]
+        }
+      },
+      "engineering_history_and_outcome": "Operated by the Western Virginia Water Authority with a submerged linear pure-O2 bubble-plume diffuser system (commissioned 2005; Gantzer et al., 2009). Field monitoring proved that hypolimnetic oxygenation preserved summer thermal stratification while increasing hypolimnetic DO and controlling soluble iron and manganese, but also revealed that HOx induces elevated hypolimnetic oxygen depletion (induced HOD via enhanced sediment boundary-layer turbulence and microbial demand), necessitating conservative O2-supply sizing.",
+      "theoretical_relevance": "Demonstrates a large, deep water-supply reservoir where conservative mixing cannot simultaneously keep bottom water cold and oxic, and underscores why our analytical minimum external O2 deficit provides a strict lower bound before accounting for HOx-induced sediment oxygen demand.",
+      "references": [
+        {
+          "citation": "Gantzer, P.A., Bryant, L.D., Little, J.C., 2009. Effect of hypolimnetic oxygenation on oxygen depletion rates in two water-supply reservoirs. Water Research 43(6), 1700-1710.",
+          "doi": "10.1016/j.watres.2008.12.053"
+        },
+        {
+          "citation": "Singleton, V.L., Little, J.C., 2006. Designing hypolimnetic aeration and oxygenation systems - a review. Environmental Science & Technology 40(24), 7512-7520.",
+          "doi": "10.1021/es060069s"
+        }
+      ]
+    },
+    {
+      "case_id": "HALLWIL_CH",
+      "lake_name": "Lake Hallwil (Hallwilersee)",
+      "location": "Canton Aargau / Canton Lucerne, Switzerland",
+      "lat": 47.2833,
+      "lon": 8.2167,
+      "intervention_type": "Deep bubble-plume pure-O2 hypolimnetic oxygenation (summer) + winter circulation (1986\u2013present)",
+      "intervention_category": "HOx_external_O2_success",
+      "morphometry": {
+        "z_max_m": 46.5,
+        "surface_area_ha": 1020.0,
+        "surface_area_m2": 10200000.0,
+        "mean_depth_m": 28.0,
+        "volume_m3": 285000000.0,
+        "has_measured_hypsography": false,
+        "morphometry_source": "Canton Aargau / Eawag Datalakes (lakes_id=8) & M\u00fcller et al. (2012, ES&T)"
+      },
+      "profiles": {
+        "post_intervention_or_active": {
+          "date": "2015-08-12",
+          "n_depths": 46,
+          "depths_m": [
+            0.5,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0,
+            31.0,
+            32.0,
+            33.0,
+            34.0,
+            35.0,
+            36.0,
+            37.0,
+            38.0,
+            39.0,
+            40.0,
+            41.0,
+            42.0,
+            43.0,
+            44.0,
+            45.0
+          ],
+          "temp_c": [
+            25.363,
+            25.305,
+            25.214,
+            25.084,
+            24.836,
+            24.157,
+            23.244,
+            22.453,
+            20.24,
+            17.202,
+            14.24,
+            11.254,
+            8.907,
+            7.534,
+            6.773,
+            6.369,
+            6.217,
+            6.13,
+            6.054,
+            6.014,
+            5.993,
+            5.978,
+            5.94,
+            5.899,
+            5.878,
+            5.864,
+            5.849,
+            5.831,
+            5.823,
+            5.793,
+            5.763,
+            5.726,
+            5.698,
+            5.68,
+            5.662,
+            5.65,
+            5.653,
+            5.67,
+            5.665,
+            5.65,
+            5.64,
+            5.639,
+            5.616,
+            5.594,
+            5.585,
+            5.58
+          ],
+          "do_mgl": [
+            9.521,
+            9.546,
+            9.612,
+            9.723,
+            9.947,
+            10.366,
+            11.364,
+            11.565,
+            12.675,
+            14.623,
+            16.145,
+            18.161,
+            20.014,
+            20.046,
+            14.741,
+            9.94,
+            7.896,
+            7.059,
+            7.166,
+            7.176,
+            7.095,
+            6.934,
+            6.7,
+            6.53,
+            6.406,
+            6.375,
+            6.408,
+            6.334,
+            6.123,
+            5.914,
+            5.986,
+            6.005,
+            6.225,
+            6.268,
+            6.3,
+            6.344,
+            6.332,
+            6.063,
+            5.714,
+            5.515,
+            5.3,
+            4.472,
+            3.93,
+            3.477,
+            2.71,
+            1.33
+          ],
+          "source_urls": [
+            "https://api.datalakes-eawag.ch/download/2919323"
+          ],
+          "condition_label": "Active summer pure-O2 HOx (Canton Aargau CTD, Aug 2015): cold hypolimnion preserved (5.6-6.4 C across 15-40 m) with DO maintained at 5.3-9.9 mg/L above the benthic boundary layer",
+          "datalakes_dataset_id": 1323
+        },
+        "additional_active_profile": {
+          "date": "2015-07-15",
+          "n_depths": 46,
+          "depths_m": [
+            0.5,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0,
+            31.0,
+            32.0,
+            33.0,
+            34.0,
+            35.0,
+            36.0,
+            37.0,
+            38.0,
+            39.0,
+            40.0,
+            41.0,
+            42.0,
+            43.0,
+            44.0,
+            45.0
+          ],
+          "temp_c": [
+            24.377,
+            24.38,
+            24.373,
+            24.362,
+            24.358,
+            24.215,
+            21.307,
+            17.669,
+            15.385,
+            13.132,
+            11.48,
+            9.739,
+            7.787,
+            6.781,
+            6.416,
+            6.351,
+            6.207,
+            6.104,
+            6.006,
+            5.996,
+            5.955,
+            5.93,
+            5.883,
+            5.823,
+            5.799,
+            5.76,
+            5.749,
+            5.724,
+            5.697,
+            5.668,
+            5.645,
+            5.632,
+            5.624,
+            5.606,
+            5.6,
+            5.608,
+            5.597,
+            5.569,
+            5.56,
+            5.557,
+            5.545,
+            5.531,
+            5.505,
+            5.503,
+            5.505,
+            5.498
+          ],
+          "do_mgl": [
+            9.104,
+            9.107,
+            9.105,
+            9.103,
+            9.104,
+            9.163,
+            12.037,
+            13.914,
+            14.762,
+            15.854,
+            17.285,
+            19.708,
+            21.065,
+            15.221,
+            11.254,
+            9.644,
+            9.004,
+            8.705,
+            8.349,
+            8.139,
+            8.228,
+            7.788,
+            7.533,
+            7.65,
+            7.747,
+            7.783,
+            7.772,
+            7.69,
+            7.679,
+            7.703,
+            7.779,
+            7.778,
+            7.671,
+            7.596,
+            7.581,
+            7.235,
+            6.629,
+            6.772,
+            6.811,
+            6.46,
+            6.003,
+            5.744,
+            5.637,
+            4.761,
+            3.838,
+            3.331
+          ],
+          "source_urls": [
+            "https://api.datalakes-eawag.ch/download/2919323"
+          ],
+          "condition_label": "Active summer pure-O2 HOx (Canton Aargau CTD, Jul 2015): hypolimnion 5.5-6.4 C, DO 6.0-9.6 mg/L (15-40 m), 3.33 mg/L at 45 m",
+          "datalakes_dataset_id": 1323
+        }
+      },
+      "engineering_history_and_outcome": "Following severe mid-20th-century eutrophication and complete summer hypolimnetic anoxia, Canton Aargau commissioned deep bubble-plume pure-O2 oxygenation (summer) and compressed-air circulation (winter) in 1986. Nearly four decades of monitoring confirm that summer HOx reliably maintains >4-6 mg/L DO throughout the cold 5.5-6.5 C hypolimnion\u2014protecting native cold-water whitefish (Coregonus spp.)\u2014while proving that internal oxygen demand does not subside until external phosphorus falls below a low marginal threshold (G\u00e4chter & Wehrli, 1998; M\u00fcller et al., 2012).",
+      "theoretical_relevance": "Iconic multi-decadal European HOx benchmark illustrating how deep external O2 injection sustains cold-water refuge (T~6 C, DO>5 mg/L) in a deeply stratified lake where mechanical mixing would destroy cold-water habitat.",
+      "references": [
+        {
+          "citation": "G\u00e4chter, R., Wehrli, B., 1998. Ten years of artificial mixing and oxygenation: No effect on the internal phosphorus loading of two eutrophic lakes. Environmental Science & Technology 32(23), 3659-3665.",
+          "doi": "10.1021/es980418l"
+        },
+        {
+          "citation": "M\u00fcller, B., Bryant, L.D., Matzinger, A., W\u00fcest, A., 2012. Hypolimnetic oxygen depletion in eutrophic lakes. Environmental Science & Technology 46(18), 9964-9971.",
+          "doi": "10.1021/es301422r"
+        }
+      ]
+    },
+    {
+      "case_id": "GREIFENSEE_CH",
+      "lake_name": "Greifensee",
+      "location": "Canton Z\u00fcrich, Switzerland",
+      "lat": 47.35,
+      "lon": 8.6833,
+      "intervention_type": "Localized summer deep-water aeration/oxygenation refuge (2009\u2013present) following pre-2009 severe anoxia",
+      "intervention_category": "Severe_anoxia_and_localized_HOx_refuge",
+      "morphometry": {
+        "z_max_m": 32.3,
+        "surface_area_ha": 845.0,
+        "surface_area_m2": 8450000.0,
+        "mean_depth_m": 17.7,
+        "volume_m3": 148000000.0,
+        "has_measured_hypsography": false,
+        "morphometry_source": "Canton Z\u00fcrich AWEL / Eawag Datalakes (lakes_id=3) & M\u00fcller et al. (2012, ES&T)"
+      },
+      "profiles": {
+        "pre_intervention_or_anoxic": {
+          "date": "2008-08-11",
+          "n_depths": 31,
+          "depths_m": [
+            0.5,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0
+          ],
+          "temp_c": [
+            23.104,
+            23.013,
+            22.938,
+            22.705,
+            22.502,
+            21.035,
+            18.751,
+            15.706,
+            12.077,
+            10.299,
+            9.47,
+            8.764,
+            8.111,
+            7.606,
+            7.2,
+            7.002,
+            6.831,
+            6.722,
+            6.574,
+            6.506,
+            6.458,
+            6.407,
+            6.357,
+            6.317,
+            6.285,
+            6.234,
+            6.209,
+            6.179,
+            6.16,
+            6.125,
+            6.083
+          ],
+          "do_mgl": [
+            11.421,
+            11.554,
+            11.571,
+            11.12,
+            10.517,
+            6.64,
+            2.588,
+            0.306,
+            0.214,
+            0.195,
+            0.166,
+            0.153,
+            0.14,
+            0.136,
+            0.13,
+            0.12,
+            0.12,
+            0.111,
+            0.11,
+            0.106,
+            0.105,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.091,
+            0.093,
+            0.09,
+            0.089,
+            0.087,
+            0.084
+          ],
+          "source_urls": [
+            "https://api.datalakes-eawag.ch/download/2945144"
+          ],
+          "condition_label": "Pre-2009 aeration baseline (Canton Z\u00fcrich AWEL CTD, Aug 2008): severe hypolimnetic anoxia (DO <= 0.21 mg/L from 8 to 30 m; T = 23.1 -> 6.1 C)",
+          "datalakes_dataset_id": 1470
+        },
+        "post_intervention_or_active": {
+          "date": "2019-08-05",
+          "n_depths": 31,
+          "depths_m": [
+            0.5,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0
+          ],
+          "temp_c": [
+            24.071,
+            24.065,
+            24.064,
+            24.047,
+            24.036,
+            22.842,
+            20.472,
+            17.377,
+            14.25,
+            12.468,
+            10.781,
+            10.021,
+            9.441,
+            8.96,
+            8.544,
+            8.033,
+            7.779,
+            7.517,
+            7.423,
+            7.372,
+            7.247,
+            7.168,
+            7.009,
+            6.904,
+            6.802,
+            6.677,
+            6.566,
+            6.48,
+            6.426,
+            6.359,
+            6.335
+          ],
+          "do_mgl": [
+            11.403,
+            11.415,
+            11.416,
+            11.37,
+            11.367,
+            10.474,
+            8.37,
+            5.771,
+            2.33,
+            1.237,
+            0.543,
+            0.474,
+            0.451,
+            0.42,
+            0.41,
+            0.409,
+            0.4,
+            0.397,
+            0.39,
+            0.38,
+            0.38,
+            0.378,
+            0.37,
+            0.378,
+            0.37,
+            0.37,
+            0.36,
+            0.36,
+            0.36,
+            0.36,
+            0.36
+          ],
+          "source_urls": [
+            "https://api.datalakes-eawag.ch/download/2945145"
+          ],
+          "condition_label": "Post-2009 pelagic monitoring station (Canton Z\u00fcrich AWEL CTD, Aug 2019): lake-wide pelagic hypolimnion remains hypoxic/anoxic (DO <= 0.54 mg/L from 10 to 30 m; T = 24.1 -> 6.3 C) outside the localized oxygenation refuge",
+          "datalakes_dataset_id": 1470
+        }
+      },
+      "engineering_history_and_outcome": "Despite decades of external phosphorus load reduction, Greifensee continued to experience severe summer hypolimnetic anoxia (DO < 0.2 mg/L below 8 m in August 2008) because areal oxygen consumption remains insensitive to phosphorus reduction above a low marginal threshold (M\u00fcller et al., 2012). In spring 2009, Canton Z\u00fcrich (AWEL) installed an artificial hypolimnetic aeration/oxygenation system specifically sized to create a localized summer fish refuge rather than destratifying the lake, confirming that full-lake cold-water restoration in strongly stratified eutrophic basins requires large external O2 inputs.",
+      "theoretical_relevance": "Classic strongly stratified eutrophic lake (delta_T = 17.0 C, 8-30 m anoxic) where our feasibility theorem proves conservative mixing cannot restore a cold-water refuge, explaining why Canton Z\u00fcrich chose localized external oxygenation rather than whole-lake mixing.",
+      "references": [
+        {
+          "citation": "M\u00fcller, B., Bryant, L.D., Matzinger, A., W\u00fcest, A., 2012. Hypolimnetic oxygen depletion in eutrophic lakes. Environmental Science & Technology 46(18), 9964-9971.",
+          "doi": "10.1021/es301422r"
+        },
+        {
+          "citation": "G\u00e4chter, R., Wehrli, B., 1998. Ten years of artificial mixing and oxygenation: No effect on the internal phosphorus loading of two eutrophic lakes. Environmental Science & Technology 32(23), 3659-3665.",
+          "doi": "10.1021/es980418l"
+        }
+      ]
+    }
+  ]
+}

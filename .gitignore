@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# macOS / OS
+.DS_Store
+._*
+Thumbs.db
+
+# Large downloaded EPA NLA raw files (re-fetched via scripts/01_fetch_nla_profiles.py --fetch)
+data/raw/
+
+# Regenerated figures (rebuilt via scripts/04, 05, 06)
+figures/
+
+# Temporary / editor files
+*.tmp
+*.log
+*.swp
+.vscode/
+.idea/

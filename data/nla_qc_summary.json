@@ -1,0 +1,104 @@
+{
+  "generated_utc": "2026-12-25T16:58:41.552558+00:00",
+  "source": "US EPA National Aquatic Resource Surveys (NLA 2007, 2012, 2017, 2022)",
+  "urls": {
+    "nla2022_profile.csv": "https://www.epa.gov/system/files/other-files/2024-08/nla2022_profile_wide.csv",
+    "nla2022_siteinfo.csv": "https://www.epa.gov/system/files/other-files/2024-08/nla22_siteinfo.csv",
+    "nla2022_waterchem.csv": "https://www.epa.gov/system/files/other-files/2024-08/nla22_waterchem_wide.csv",
+    "nla2022_cond.csv": "https://www.epa.gov/system/files/other-files/2024-08/nla22_condition_combined_2024-08-13_0.csv",
+    "nla2017_profile.csv": "https://www.epa.gov/sites/default/files/2021-04/nla_2017_profile-data.csv",
+    "nla2017_siteinfo.csv": "https://www.epa.gov/sites/default/files/2021-04/nla_2017_site_information-data.csv",
+    "nla2017_waterchem.csv": "https://www.epa.gov/sites/default/files/2021-04/nla_2017_water_chemistry_chla-data.csv",
+    "nla2012_profile.csv": "https://www.epa.gov/system/files/other-files/2024-09/nla2012_profile_wide.csv",
+    "nla2012_siteinfo.csv": "https://www.epa.gov/sites/default/files/2016-12/nla2012_wide_siteinfo_08232016.csv",
+    "nla2012_waterchem.csv": "https://www.epa.gov/sites/default/files/2016-12/nla2012_waterchem_wide.csv",
+    "nla2012_chla.csv": "https://www.epa.gov/sites/default/files/2016-11/nla2012_chla_wide.csv",
+    "nla2007_profile.csv": "https://www.epa.gov/sites/default/files/2013-09/nla2007_profile_20091008.csv",
+    "nla2007_siteinfo.csv": "https://www.epa.gov/sites/default/files/2014-01/nla2007_sampledlakeinformation_20091113.csv",
+    "nla2007_waterchem.csv": "https://www.epa.gov/sites/default/files/2014-10/nla2007_chemical_conditionestimates_20091123.csv",
+    "nla_all_pop.csv": "https://www.epa.gov/system/files/other-files/2024-08/nla2007-2022_data_forpopestimates_indexvisits_probsites_0.csv"
+  },
+  "per_cycle_raw": {
+    "2007": {
+      "raw_rows": 12670,
+      "raw_visits": 1252,
+      "after_qa_flag_rows": 12484
+    },
+    "2012": {
+      "raw_rows": 11225,
+      "raw_visits": 1230,
+      "after_qa_flag_rows": 11225
+    },
+    "2017": {
+      "raw_rows": 11052,
+      "raw_visits": 1210,
+      "after_qa_flag_rows": 11052
+    },
+    "2022": {
+      "raw_rows": 10617,
+      "raw_visits": 1225,
+      "after_qa_flag_rows": 10569
+    }
+  },
+  "qc_funnel": {
+    "total_raw_profile_rows_post_flag": 45330,
+    "total_raw_visits_post_flag": 4901,
+    "after_physical_bounds_rows": 43172,
+    "after_physical_bounds_visits": 4794,
+    "after_duplicate_depth_averaging_rows": 42423,
+    "after_min_5_depths_visits": 3563,
+    "after_surface_to_bottom_span_visits": 3385,
+    "final_clean_profile_rows": 37390,
+    "final_index_visits_v1": 3132,
+    "final_unique_lakes": 2262,
+    "repeat_lakes_2plus_cycles": 704,
+    "repeat_lakes_3plus_cycles": 170,
+    "repeat_lakes_all4_cycles": 20,
+    "n_states": 48,
+    "n_ecoregions": 9,
+    "ecoregion_counts": {
+      "WMT": 587,
+      "UMW": 525,
+      "TPL": 469,
+      "SAP": 402,
+      "NAP": 380,
+      "CPL": 302,
+      "SPL": 290,
+      "XER": 276,
+      "NPL": 154
+    },
+    "missing_area_ha_visits": 0,
+    "missing_ptl_visits": 14,
+    "missing_chla_visits": 9
+  },
+  "per_cycle_valid": {
+    "2007": {
+      "valid_visits": 906,
+      "index_visits": 841,
+      "unique_lakes": 847,
+      "median_depths": 9.0,
+      "median_max_depth_m": 7.5
+    },
+    "2012": {
+      "valid_visits": 824,
+      "index_visits": 760,
+      "unique_lakes": 768,
+      "median_depths": 8.0,
+      "median_max_depth_m": 6.0
+    },
+    "2017": {
+      "valid_visits": 832,
+      "index_visits": 764,
+      "unique_lakes": 771,
+      "median_depths": 8.0,
+      "median_max_depth_m": 6.3
+    },
+    "2022": {
+      "valid_visits": 823,
+      "index_visits": 767,
+      "unique_lakes": 770,
+      "median_depths": 8.0,
+      "median_max_depth_m": 6.0
+    }
+  }
+}
