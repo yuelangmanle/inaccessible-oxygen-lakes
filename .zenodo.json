@@ -1,0 +1,35 @@
+{
+  "title": "Code and data workflow for: When Oxygen Is Present but Inaccessible: Can Mixing Restore Cold-Water Refuges in Stratified Lakes?",
+  "description": "Reproducibility scripts, public bathymetry and historical case inputs, and summary tables for screening local-exchange dissolved oxygen ceilings across stratified lakes (U.S. EPA National Lakes Assessment 2007–2022, finite-volume simulations, surveyed bathymetry validation, and historical lake restoration records).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Deng, Zijie",
+      "affiliation": "Jiangxi Provincial Key Laboratory of Water Resources Allocation and Efficient Utilization, Jiangxi University of Water Resources and Electric Power, Nanchang 330099, China",
+      "orcid": "0009-0002-4824-9764"
+    },
+    {
+      "name": "Xia, Yu",
+      "affiliation": "Jiangxi Provincial Key Laboratory of Water Resources Allocation and Efficient Utilization, Jiangxi University of Water Resources and Electric Power, Nanchang 330099, China"
+    },
+    {
+      "name": "Yu, Jiyang",
+      "affiliation": "Jiangxi Provincial Key Laboratory of Water Resources Allocation and Efficient Utilization, Jiangxi University of Water Resources and Electric Power, Nanchang 330099, China",
+      "orcid": "0009-0007-9615-7131"
+    },
+    {
+      "name": "Liao, Zhenyu",
+      "affiliation": "School of Geography and Environment, Jiangxi Normal University, Nanchang 330022, China",
+      "orcid": "0009-0000-3035-4828"
+    }
+  ],
+  "keywords": [
+    "Lake restoration",
+    "Artificial destratification",
+    "Hypolimnetic oxygenation",
+    "Cold-water refuge",
+    "Dissolved oxygen",
+    "Thermal stratification"
+  ]
+}

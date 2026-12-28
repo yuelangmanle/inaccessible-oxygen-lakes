@@ -111,7 +111,9 @@ python3 scripts/06_draw_graphical_abstract.py
 
 This repository is released under the [MIT License](LICENSE).
 
-## Citation
+## Citation and Archive
+
+Zenodo archive (Concept DOI, resolves to the latest release): [https://doi.org/10.5281/zenodo.25720962](https://doi.org/10.5281/zenodo.25720962)
 
 If you use this code or derived outputs, please cite:
 
